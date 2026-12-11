@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #059669;
+  --brand-primary-hover: #047857;
+  --brand-primary-soft: rgba(5, 150, 105, 0.08);
+  --ph-ink: #1a3338;
+  --ph-ink-muted: #5b6b70;
+  --ph-ink-faint: #8a979b;
+  --ph-accent: #0fddcc;
+  --ph-accent-ink: #0b2a2e;
+  --ph-accent-text: #0f766e;
+  --ph-line: #e3e7e7;
+  --ph-line-soft: #eef1f1;
+  --ph-sunk: #f4f6f6;
+}
+
+@layer base {
+  body {
+    background-color: #ffffff;
+    color: #404040;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+}
+
+.nh-hero-gradient {
+  background: linear-gradient(135deg, rgba(170, 200, 240, 0.55) 0%, #eceaf8 52%, #f6edf7 100%);
+}
+
+.nh-getting-started-gradient {
+  background: linear-gradient(135deg, #dce7fa 0%, #ebe5fa 58%, #f4edf8 100%);
+}
+
+/* Light crisp scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f6f6;
+}
+::-webkit-scrollbar-thumb {
+  background: #cfd7d9;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8a979b;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .ats-resume-document {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    color: #000000 !important;
+    background: #ffffff !important;
+    width: 100% !important;
+  }
+}
